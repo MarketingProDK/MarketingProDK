@@ -1,6 +1,6 @@
 ## Jacqueline Petersen · MarketingPro
 
-Jeg bygger AI-agenter og automatiseringer til marketing, B2B-salg og fundraising. Bag mig ligger 14 års arbejde med performance marketing, paid search, SEO, CRM og marketing automation på de nordiske markeder.
+Jeg bygger AI-agenter og automatiseringer til marketing, B2B-salg og fundraising. Jeg har arbejdet hands-on med performance marketing, paid search, SEO, CRM og marketing automation på de nordiske markeder.
 
 **Det, jeg bygger**
 
